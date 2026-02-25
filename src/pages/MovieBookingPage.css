@@ -1,0 +1,423 @@
+:root {
+    --primary: #f84464;
+    --dark-bg: #0f1115;
+    --card-bg: #1a1d23;
+    --glass: rgba(255, 255, 255, 0.05);
+    --text-muted: #94a3b8;
+}
+
+.mb-booking-view {
+    background-color: var(--dark-bg);
+    color: white;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- Hero Section --- */
+.mb-hero {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+}
+
+.mb-hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.mb-hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(40px) brightness(0.4);
+    transform: scale(1.1);
+}
+
+.mb-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, var(--dark-bg));
+}
+
+.mb-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.mb-back-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
+
+.mb-hero-main {
+    margin-top: auto;
+    display: flex;
+    gap: 30px;
+    align-items: flex-end;
+    padding-bottom: 40px;
+}
+
+.mb-poster-card {
+    width: 160px;
+    aspect-ratio: 2/3;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.mb-poster-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mb-play-trigger {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.mb-poster-card:hover .mb-play-trigger {
+    opacity: 1;
+}
+
+.mb-movie-details h1 {
+    font-size: 42px;
+    font-weight: 900;
+    margin: 10px 0;
+    letter-spacing: -1px;
+}
+
+.mb-rating-row {
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.mb-stars {
+    color: #FFC107;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.mb-votes {
+    color: var(--text-muted);
+}
+
+.mb-metadata {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.mb-age {
+    border: 1px solid var(--text-muted);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+/* --- Sticky Nav --- */
+.mb-interface-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(15, 17, 21, 0.8);
+    backdrop-filter: blur(20px);
+    padding: 15px 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mb-date-scroller {
+    display: flex;
+    gap: 12px;
+}
+
+.mb-date-pill {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    padding: 8px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mb-date-pill.active {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 8px 20px rgba(248, 68, 100, 0.3);
+}
+
+.d-day {
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.d-num {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.mb-filter-row {
+    display: flex;
+    gap: 10px;
+}
+
+.mb-filter-chip {
+    background: var(--glass);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- Cinema Grid --- */
+.mb-cinema-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+}
+
+.mb-section-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.mb-legend {
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.mb-legend span::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.mb-legend .available::before {
+    background: #4ade80;
+}
+
+.mb-legend .filling::before {
+    background: #fbbf24;
+}
+
+.mb-cinema-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 25px;
+}
+
+.mb-cinema-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+}
+
+.mb-cinema-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+}
+
+.mb-card-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.mb-cinema-info h3 {
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.mb-location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.mb-like {
+    cursor: pointer;
+    transition: 0.3s;
+    color: var(--text-muted);
+}
+
+.mb-like.liked {
+    color: var(--primary);
+    transform: scale(1.2);
+}
+
+.mb-time-slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 12px;
+}
+
+.mb-slot-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+
+.mb-slot {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.mb-slot .time {
+    display: block;
+    font-weight: 800;
+    color: #4ade80;
+    font-size: 14px;
+}
+
+.mb-slot-wrapper.filling .time {
+    color: #fbbf24;
+}
+
+.mb-slot .screen {
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.mb-price-pop {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.8);
+    background: white;
+    color: black;
+    font-size: 10px;
+    font-weight: 900;
+    padding: 2px 8px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.mb-slot-wrapper:hover .mb-slot {
+    background: white;
+    border-color: white;
+}
+
+.mb-slot-wrapper:hover .mb-slot * {
+    color: black;
+}
+
+.mb-slot-wrapper:hover .mb-price-pop {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
+
+.mb-card-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 11px;
+    font-weight: 700;
+    color: #4ade80;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.page-loader {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--dark-bg);
+}
+
+.page-loader span {
+    width: 40px;
+    height: 40px;
+    border: 4px solid var(--primary);
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .mb-cinema-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mb-hero-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mb-movie-details h1 {
+        font-size: 28px;
+    }
+
+    .mb-interface-sticky {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+}

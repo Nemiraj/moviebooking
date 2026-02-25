@@ -1,0 +1,131 @@
+/* Footer Base Styles */
+.footer-root {
+    background-color: #0f0f0f;
+    /* Deep black/charcoal */
+    color: #ffffff;
+    padding: 80px 24px 40px;
+    font-family: 'Outfit', sans-serif;
+    border-top: 1px solid #222;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    /* Brand section takes more width */
+    gap: 60px;
+}
+
+/* Brand Section */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-logo h3 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 0;
+}
+
+.logo-icon {
+    font-size: 28px;
+}
+
+.footer-description {
+    color: #9a958e;
+    /* Subtle grey text */
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+/* Navigation Groups */
+.footer-nav-group h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-links li {
+    color: #9a958e;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+    /* Subtle slide effect on hover */
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+    margin-top: 80px;
+    padding-top: 30px;
+    border-top: 1px solid #222;
+}
+
+.footer-bottom-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-root {
+        padding: 60px 24px 100px;
+        /* Extra bottom padding for mobile nav */
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        /* Stack columns on mobile */
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    .footer-description {
+        margin: 0 auto;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,239 @@
+/* --- Global Styles --- */
+.district-container {
+    max-width: 1264px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fff;
+}
+
+.page-section {
+    margin-bottom: 60px;
+}
+
+/* --- Section Heading with Decorative Lines --- */
+.section-header-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1c1c1c;
+    white-space: nowrap;
+}
+
+.gradient-line {
+    height: 2px;
+    flex-grow: 1;
+}
+
+.line-left {
+    background: linear-gradient(to left, #545459, #131316);
+}
+
+.line-right {
+    background: linear-gradient(to right, #545459, #131316);
+}
+
+/* --- Carousel Handling --- */
+.carousel-section {
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.carousel-wrapper {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.carousel-wrapper::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+.next-btn {
+    position: absolute;
+    right: -25px;
+    top: 40%;
+    width: 48px;
+    height: 48px;
+    background: white;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    z-index: 2;
+    font-size: 18px;
+}
+
+/* --- Event Card --- */
+.event-card {
+    min-width: 296px;
+    border: 1px solid #f3f3f3;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image-wrapper {
+    position: relative;
+    height: 400px;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.offer-strip {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #6D49FD, #8B6EFE);
+    color: white;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.card-content {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card-sub {
+    color: #696969;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: #1c1c1c;
+}
+
+.card-loc {
+    color: #1c1c1c;
+    font-size: 14px;
+}
+
+.card-price {
+    color: #545459;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* --- Artist Card --- */
+.artist-card {
+    min-width: 190px;
+    text-align: center;
+}
+
+.artist-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.artist-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1c1c1c;
+    margin: 0;
+}
+
+/* --- Movie Grid & Card --- */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    border: 1px solid #f3f3f3;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.movie-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.movie-content {
+    padding: 12px;
+}
+
+.movie-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.movie-info {
+    font-size: 13px;
+    color: #696969;
+}
+
+/* --- Banner --- */
+.promo-banner {
+    width: 100%;
+    margin: 40px 0;
+}
+
+.promo-banner img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 18px;
+    }
+
+    .gradient-line {
+        display: none;
+    }
+
+    .event-card {
+        min-width: 260px;
+    }
+
+    .card-image-wrapper {
+        height: 320px;
+    }
+
+    .artist-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

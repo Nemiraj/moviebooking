@@ -1,0 +1,357 @@
+/* --- NAVBAR CORE STYLES --- */
+.master-header {
+    width: 100%;
+    background-color: #ffffff;
+    padding-top: 8px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    border-bottom: 1px solid #f3f3f3;
+    box-shadow: 0px 1px 4px 0px rgba(0, 0, 0, 0.12);
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.main-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 54px;
+    gap: 15px;
+}
+
+.brand-section {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.district-logo {
+    width: 108px;
+    filter: invert(1);
+}
+
+.divider {
+    background-color: #d1d5db;
+    height: 30px;
+    width: 1.5px;
+    margin: 0 14px;
+    opacity: 0.5;
+}
+
+.location-btn {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    min-width: 180px;
+    text-align: left;
+}
+
+.location-icon {
+    color: #ff3f6c;
+    margin-right: 4px;
+}
+
+.location-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.location-text .city {
+    color: #1c1c1c;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.location-text .state {
+    color: #696969;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-scroll-wrapper {
+    flex: 1;
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 0 10px;
+}
+
+.nav-scroll-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-items-list {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    color: #545459;
+    white-space: nowrap;
+}
+
+.nav-link.active {
+    background-color: #E2F1FE;
+    color: #0B70D5;
+}
+
+.icon-span {
+    display: flex;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+}
+
+.actions-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-avatar-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-bar-tablet {
+    display: none;
+    width: 100%;
+    padding-bottom: 15px;
+    margin-top: 12px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    height: 44px;
+    border: 1px solid #e2e2e2;
+    border-radius: 12px;
+    padding: 0 16px;
+    gap: 12px;
+    background-color: #fff;
+}
+
+.search-box span {
+    color: #9c9c9c;
+    font-size: 14px;
+}
+
+/* --- MODAL STYLES --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 800px;
+    height: 85vh;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.close-x {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.location-search-input {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #e2e2e2;
+    border-radius: 12px;
+    padding: 0 16px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+.current-location-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #6D49FD;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.modal-scroll-area {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 24px 0 16px;
+}
+
+.popular-cities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 16px;
+}
+
+.city-card img {
+    width: 100%;
+    cursor: pointer;
+}
+
+.alphabet-sticky-header {
+    position: sticky;
+    top: -1px;
+    background: white;
+    z-index: 10;
+    padding-bottom: 12px;
+}
+
+.alphabet-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.alpha-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #9c9c9c;
+}
+
+.alpha-btn.active {
+    color: #6D49FD;
+    background: #f0edff;
+    border-radius: 50%;
+}
+
+.all-cities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding-top: 20px;
+}
+
+.city-name-btn {
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* --- Brand / Logo Section --- */
+.brand-section {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    /* white background */
+    padding: 10px 20px;
+    /* space around logo */
+    border-radius: 8px;
+    /* optional rounded corners */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* subtle shadow */
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.district-logo {
+    height: 50px;
+    /* adjust size as needed */
+    width: auto;
+    object-fit: contain;
+}
+
+.divider {
+    width: 1px;
+    height: 40px;
+    background-color: #e0e0e0;
+    /* subtle gray line */
+    margin-left: 15px;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1279px) {
+    .search-icon-desktop {
+        display: none;
+    }
+
+    .search-bar-tablet {
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .logo-wrapper,
+    .divider {
+        display: none;
+    }
+
+    .all-cities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
