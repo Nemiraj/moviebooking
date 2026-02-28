@@ -27,7 +27,7 @@ const MovieBookingPage = () => {
         setLoading(true);
         try {
             const response = await fetch(
-                `http://127.0.0.1:8000/api/movies/${id}/booking/?date=${selectedDate.fullDate}`
+                `https://moviebooking-backend-6.onrender.com/api/movies/${id}/booking/?date=${selectedDate.fullDate}`
             );
             const data = await response.json();
             setMovie(data.movie);

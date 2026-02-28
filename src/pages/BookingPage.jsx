@@ -239,7 +239,7 @@ const SeatBooking = () => {
         const today = new Date().toISOString().split('T')[0];
         try {
             // Recommendation: In production, the backend should handle "find nearest showtime"
-            const res = await axios.get(`http://127.0.0.1:8000/api/movies/${movieId}/booking/?date=${today}`);
+            const res = await axios.get(`https://moviebooking-backend-6.onrender.com/api/movies/${movieId}/booking/?date=${today}`);
 
             if (res.data.cinemas?.length > 0) {
                 const mainCinema = res.data.cinemas[0];

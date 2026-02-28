@@ -157,7 +157,7 @@ const OrderReview = () => {
     useEffect(() => {
         const fetchOrder = async () => {
             try {
-                const res = await axios.get(`http://127.0.0.1:8000/api/orders/${bookingId}/`);
+                const res = await axios.get(`https://moviebooking-backend-6.onrender.com/api/orders/${bookingId}/`);
                 setOrder(res.data);
                 setTimer(res.data.timer_seconds || 480);
                 setPhone(res.data.contact || "");
